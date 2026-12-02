@@ -179,7 +179,7 @@ in
       "kitty"
       "codex-app"
       "claude"
-      # "istat-menus"
+      "istat-menus"
       "hammerspoon"
       "charles"
       "kiro-cli"
